@@ -1,0 +1,31 @@
+﻿@model ContactFormModel
+
+<h1>Create and submit a contact</h1>
+
+<form asp-action="submit" method="POST">
+
+    <div>
+        <label asp-for="Name"></label><br />
+        <input asp-for="Name" /> 
+        <span asp-validation-for="Name"></span>
+    </div>
+
+    <div>
+        <label asp-for="Email"></label><br />
+        <input asp-for="Email" />
+        <span asp-validation-for="Email"></span>
+    </div>
+
+    <div>
+        <label asp-for="Message"></label><br />
+        <input asp-for="Message" />
+        <span asp-validation-for="Message"></span>
+    </div>
+
+    <button type="submit">Send</button>
+
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
